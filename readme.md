@@ -183,7 +183,7 @@ sudo ufw status
 - `Status: active` is required. If you use SSH, run `sudo ufw allow ssh` before `sudo ufw enable`.
 - The launch file limits rosbridge to `/cmd_vel` and `/air_swimmer/reset`.
 - Use the remote only at home or on your own hotspot, and stop the launch afterwards.
-- `1714:1764` rules belong to KDE Connect / GSConnect, not this project.
+
 
 ## 8. Checks and troubleshooting
 
